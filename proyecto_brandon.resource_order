@@ -1,0 +1,14 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"oFlag","order":4,"path":"objects/oFlag/oFlag.yy",},
+    {"name":"oPlataformer","order":6,"path":"objects/oPlataformer/oPlataformer.yy",},
+    {"name":"oPlayer","order":2,"path":"objects/oPlayer/oPlayer.yy",},
+    {"name":"oSolid","order":9,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oSpikes","order":8,"path":"objects/oSpikes/oSpikes.yy",},
+    {"name":"sFlag","order":3,"path":"sprites/sFlag/sFlag.yy",},
+    {"name":"sPlataformer","order":5,"path":"sprites/sPlataformer/sPlataformer.yy",},
+    {"name":"sPlayer","order":1,"path":"sprites/sPlayer/sPlayer.yy",},
+    {"name":"sSpikes","order":7,"path":"sprites/sSpikes/sSpikes.yy",},
+  ],
+}
